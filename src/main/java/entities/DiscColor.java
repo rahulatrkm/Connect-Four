@@ -1,6 +1,6 @@
 package entities;
 
-public enum ButtonColor {
+public enum DiscColor {
     RED,
     BLUE
 }
